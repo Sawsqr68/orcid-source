@@ -26,10 +26,10 @@ the software.
     <description>The parent ORCID pom that all sub-projects reside under</description>
 
     <properties>
-        <spring.version>4.1.5.RELEASE</spring.version>
-        <security.version>3.2.5.RELEASE</security.version>
+        <spring.version>6.2.12</spring.version>
+        <security.version>5.7.14</security.version>
         <jersey.version>1.18.3</jersey.version>
-        <solr.version>4.10.4</solr.version>
+        <solr.version>9.8.0</solr.version>
         <aspectj.version>1.8.4</aspectj.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
@@ -393,7 +393,7 @@ the software.
             <!-- jsoup HTML parser library @ http://jsoup.org/ -->
             <groupId>org.jsoup</groupId>
             <artifactId>jsoup</artifactId>
-            <version>1.7.2</version>
+            <version>1.15.3</version>
         </dependency>
         <dependency>
             <groupId>commons-logging</groupId>
@@ -474,7 +474,7 @@ the software.
             <dependency>
                 <groupId>commons-beanutils</groupId>
                 <artifactId>commons-beanutils</artifactId>
-                <version>1.8.3</version>
+                <version>1.11.0</version>
                 <scope>compile</scope>
             </dependency>
 
@@ -592,7 +592,7 @@ the software.
             <dependency>
                 <groupId>org.springframework.security.oauth</groupId>
                 <artifactId>spring-security-oauth2</artifactId>
-                <version>2.0.5.RELEASE_DOUBLE_ENCODE_PATCH_SNAPSHOT</version>
+                <version>2.5.2.RELEASE</version>
                 <scope>compile</scope>
             </dependency>
             <dependency>
@@ -734,7 +734,7 @@ the software.
             <dependency>
 				<groupId>org.apache.httpcomponents</groupId>
 				<artifactId>httpclient</artifactId>
-				<version>4.3.5</version>
+				<version>4.5.14</version>
                 <scope>compile</scope>
 			</dependency>
             <dependency>
@@ -753,7 +753,7 @@ the software.
             <dependency>
                 <groupId>org.postgresql</groupId>
                 <artifactId>postgresql</artifactId>
-                <version>9.3-1101-jdbc41</version>
+                <version>42.3.9</version>
             </dependency>
             <dependency>
                 <groupId>org.hibernate</groupId>
@@ -764,7 +764,7 @@ the software.
             <dependency>
                 <groupId>org.hibernate</groupId>
                 <artifactId>hibernate-core</artifactId>
-                <version>4.3.11.Final</version>
+                <version>5.3.20.Final</version>
             </dependency>
             <dependency>
                 <groupId>org.hibernate.javax.persistence</groupId>
@@ -780,7 +780,7 @@ the software.
             <dependency>
                 <groupId>org.liquibase</groupId>
                 <artifactId>liquibase-core</artifactId>
-                <version>3.2.0</version>
+                <version>4.8.0</version>
             </dependency>
             <dependency>
                 <groupId>net.sf.ehcache</groupId>
@@ -850,13 +850,13 @@ the software.
             <dependency>
                 <groupId>commons-io</groupId>
                 <artifactId>commons-io</artifactId>
-                <version>2.1</version>
+                <version>2.14.0</version>
                 <scope>compile</scope>
             </dependency>
             <dependency>
                 <groupId>org.apache.commons</groupId>
                 <artifactId>commons-lang3</artifactId>
-                <version>3.1</version>
+                <version>3.18.0</version>
                 <scope>compile</scope>
             </dependency>
             <dependency>
@@ -867,7 +867,7 @@ the software.
             <dependency>
                 <groupId>org.hibernate</groupId>
                 <artifactId>hibernate-validator</artifactId>
-                <version>4.3.2.Final</version>
+                <version>6.2.0.Final</version>
                 <scope>compile</scope>
             </dependency>
             <dependency>
@@ -900,7 +900,7 @@ the software.
             <dependency>
                 <groupId>dnsjava</groupId>
                 <artifactId>dnsjava</artifactId>
-                <version>2.1.6</version>
+                <version>3.6.0</version>
             </dependency>
             <dependency>
                 <groupId>ma.glasnost.orika</groupId>
@@ -910,7 +910,7 @@ the software.
             <dependency>
                 <groupId>org.apache.jena</groupId>
                 <artifactId>jena-core</artifactId>
-                <version>2.10.1</version>
+                <version>4.2.0</version>
             </dependency>
             <dependency>
                 <groupId>org.bouncycastle</groupId>
@@ -934,7 +934,7 @@ the software.
             <dependency>
                 <groupId>junit</groupId>
                 <artifactId>junit</artifactId>
-                <version>4.10</version>
+                <version>4.13.2</version>
                 <scope>test</scope>
             </dependency>
             <dependency>
@@ -946,7 +946,7 @@ the software.
             <dependency>
                 <groupId>org.hsqldb</groupId>
                 <artifactId>hsqldb</artifactId>
-                <version>2.3.1</version>
+                <version>2.7.1</version>
                 <scope>test</scope>
             </dependency>
             <dependency>
